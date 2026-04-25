@@ -1,3 +1,7 @@
+OUTPUT: 
+<img width="1366" height="768" alt="1000058736" src="https://github.com/user-attachments/assets/70dee29a-b55c-4322-bea2-34f962f508cd" />
+<img width="1366" height="768" alt="1000058735" src="https://github.com/user-attachments/assets/b2eeca82-1184-47ae-9124-6c0608c0d426" />
+
 # Async-Data-Architect
 Async Data Architect: The Evolution of a Data Pipeline
 
